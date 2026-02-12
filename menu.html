@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu | Nova Kitchen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">Nova Kitchen</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="contact.html">Contact</a>
+
+<div class="cart-icon">
+🛒 <span id="cart-count">0</span>
+</div>
+
+
+</nav>
+</header>
+
+<!-- MENU SECTION -->
+<section class="menu-section">
+
+<h2>Our Menu</h2>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+  <img src="images/jollof.jpg" alt="Jollof Rice">
+  <h3>Jollof Rice</h3>
+  <p>₦3,000</p>
+
+<a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Jollof%20Rice.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('jollof Rice', 3000)" class="cart-btn">
+Add to cart
+</button>
+
+</div>
+
+<div class="menu-card">
+  <img src="images/friedrice.jpg" alt="Fried Rice">
+  <h3>Fried Rice</h3>
+  <p>₦3,000</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Fried%20Rice.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Fried Rice', 3000)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/egusi.jpg" alt="Eba and Egusi">
+  <h3>Eba & Egusi Soup</h3>
+  <p>₦3,500</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Eba%20%26%20Egusi.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Eba & Egusi', 2200)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/ogbono.jpg" alt="Eba and Ogbono">
+  <h3>Eba & Ogbono Soup</h3>
+  <p>₦3,500</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Eba%20%26%20Ogbono.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Eba & Ogbono', 2200)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/poundedyam.jpg" alt="Pounded Yam and Egusi">
+  <h3>Pounded Yam & Egusi Soup</h3>
+  <p>₦4,000</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Pounded%20Yam%20%26%20Egusi.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Pounded Yam & Egusi', 2500)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/amala.jpg" alt="Amala and Gbegiri">
+  <h3>Amala & Gbegiri</h3>
+  <p>₦3,500</p>
+
+<a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Amala%20%26%20Gbegiri.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Amala & Gbegiri', 2300)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/ofada.jpg" alt="Ofada and Ayamase">
+  <h3>Ofada Rice & Ayamase</h3>
+  <p>₦4,000</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Ofada%20Rice%20%26%20Ayamase.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Ofada Rice & Ayamase', 3000)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/whiterice.jpg" alt="White Rice and Stew">
+  <h3>White Rice & Stew</h3>
+  <p>₦3,000</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20White%20Rice%20%26%20Stew.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('White Rice & Stew', 2000)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/moimoi.jpg" alt="Moimoi">
+  <h3>Moimoi</h3>
+  <p>₦1,000</p>
+
+<a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Moi%20Moi.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Moi Moi', 800)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/plantain.jpg" alt="Fried Plantain">
+  <h3>Fried Plantain</h3>
+  <p>₦1,000</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Fried%20Plantain.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Plantain', 600)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<!-- EXTRA FOOD ADDED ⭐ -->
+
+<div class="menu-card">
+  <img src="images/chicken.jpg" alt="Chicken Pepper Soup">
+  <h3>Chicken Pepper Soup</h3>
+  <p>₦2,000</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Chicken%20Pepper%20Soup.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Chicken Pepper Soup', 2500)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/goat.jpg" alt="Goat Meat Pepper Soup">
+  <h3>Goat Meat Pepper Soup</h3>
+  <p>₦2,500</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Goat%20Meat%20Pepper%20Soup.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Goat Meat Pepper Soup', 3000)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/beans.jpg" alt="Beans and Plantain">
+  <h3>Beans & Fried Plantain</h3>
+  <p>₦1,800</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Beans%20%26%20Plantain.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Beans & Plantain', 1800)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/spagetti.jpg" alt="Jollof Spaghetti">
+  <h3>Jollof Spaghetti</h3>
+  <p>₦1,700</p>
+
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Jollof%20Spaghetti.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Jollof Spaghetti', 2000)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+<h2 class="menu-category">Drinks</h2>
+
+<div class="menu-card">
+  <img src="images/coca.jpg" alt="Coca-Cola">
+  <h3>Coca-Cola</h3>
+  <p>₦700</p>
+<a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Coke.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Coke', 700)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+<div class="menu-card">
+  <img src="images/fanta.jpg" alt="Fanta">
+  <h3>Fanta</h3>
+  <p>₦700</p>
+<a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Fanta.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Fanta', 700)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/sprit.jpg" alt="Sprite">
+  <h3>Sprite</h3>
+  <p>₦700</p>
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Sprite.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Sprite', 700)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/malt.jpg" alt="Malt">
+  <h3>Malt</h3>
+  <p>₦1000</p>
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Malt.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Malt', 1000)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+ 
+
+<div class="menu-card">
+  <img src="images/water.jpg" alt="Bottle Water">
+  <h3>Bottle Water</h3>
+  <p>₦300</p>
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Water.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Water', 300)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/zobo.jpg" alt="Zobo">
+  <h3>Zobo</h3>
+  <p>₦600</p>
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Zobo.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Zobo', 600)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+<div class="menu-card">
+  <img src="images/chapman.jpg" alt="Chapman">
+  <h3>Chapman</h3>
+  <p>₦2000</p>
+  <a href="https://wa.me/2348164493034?text=Hello%2C%20I%20want%20to%20order%20Chapman.%20Please%20deliver%20to%20_____" class="order-btn">
+Order Now
+</a>
+
+<button onclick="addToCart('Chapman', 2000)" class="cart-btn">
+Add to Cart
+</button>
+
+</div>
+
+
+</div>
+</section>
+
+
+<footer>
+<p>© 2026 Nova Kitchen. All rights reserved.</p>
+</footer>
+
+<a href="https://wa.me/2348164493034" class="whatsapp-float">
+Order on WhatsApp
+</a>
+
+<section class="cart-section">
+    <h2>Your Cart</h2>
+
+    <ul id="cart-items"></ul>
+
+    <p>Total: ₦<span id="cart-total">0</span></p>
+
+    <button onclick="checkout()">Checkout</button>
+</section>
+
+
+<script>
+let cart = [];
+
+function addToCart(name, price) {
+
+    let existing = cart.find(item => item.name === name);
+
+    if (existing) {
+        existing.quantity++;
+    } else {
+        cart.push({ name, price, quantity: 1 });
+    }
+
+    showCart();
+}
+
+function increase(index) {
+    cart[index].quantity++;
+    showCart();
+}
+
+function decrease(index) {
+
+    if (cart[index].quantity > 1) {
+        cart[index].quantity--;
+    } else {
+        cart.splice(index, 1);
+    }
+
+    showCart();
+}
+
+function showCart() {
+
+    let cartItems = document.getElementById("cart-items");
+    let totalBox = document.getElementById("cart-total");
+    let cartCount = document.getElementById("cart-count");
+
+    cartItems.innerHTML = "";
+
+    let total = 0;
+    let count = 0;
+
+    cart.forEach((item, index) => {
+
+        total += item.price * item.quantity;
+        count += item.quantity;
+
+        let li = document.createElement("li");
+
+        li.innerHTML =
+            item.name + " x " + item.quantity +
+            " - ₦" + (item.price * item.quantity) +
+            ` <button onclick="increase(${index})">+</button>
+              <button onclick="decrease(${index})">-</button>`;
+
+        cartItems.appendChild(li);
+    });
+
+    totalBox.textContent = total;
+    cartCount.textContent = count;
+}
+
+function checkout() {
+
+    if (cart.length === 0) {
+        alert("Cart is empty");
+        return;
+    }
+
+    let message = "Hello Nova Kitchen, I want to order:\n\n";
+
+    let total = 0;
+
+    cart.forEach(item => {
+        message += `${item.name} x${item.quantity} - ₦${item.price * item.quantity}\n`;
+        total += item.price * item.quantity;
+    });
+
+    message += `\nTotal: ₦${total}`;
+    message += `\nDelivery Location: ______`;
+
+    let url = "https://wa.me/2348164493034?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+}
+
+
+</script>
+
+
+</body>
+
+<div id="cart-popup" class="cart-popup">Item added to cart ✅</div>
+</html>
+
